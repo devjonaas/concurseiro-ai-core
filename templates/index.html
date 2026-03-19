@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>ConcurseiroAI - Dashboard</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Concurseiro<span>AI</span></h1>
+            <p>Seu progresso é a nossa meta.</p>
+        </header>
+
+        <main class="card">
+            <h2>Bem-vindo, {{ dados.nome if dados else 'Estudante' }}!</h2>
+            <div class="stats">
+                <div class="stat-item">
+                    <span>XP Total</span>
+                    <strong>{{ dados.pontos if dados else 0 }}</strong>
+                </div>
+            </div>
+            
+            <div class="progress-container">
+                <div class="progress-bar" style="width: 70%;"></div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
